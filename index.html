@@ -2599,6 +2599,60 @@ body,.app,.content,.panel,.legacy-content,.dossier-text{
 }
 </style>
 
+
+<style id="black-white-global-theme">
+/* BLACK ARCHIVE — global monochrome pass.
+   Keeps the original layout, typography, animations and interactions intact. */
+html {
+  filter: grayscale(1);
+  background: #050505 !important;
+}
+body {
+  background: #050505 !important;
+}
+::selection {
+  background: #f0f0f0 !important;
+  color: #050505 !important;
+}
+/* Make the overall interface read closer to the supplied black/white reference. */
+.app {
+  background: linear-gradient(135deg, #050505, #0b0b0b 55%, #060606) !important;
+}
+.topbar, .sidebar, .rightbar, .footer,
+.panel, .metric, .modalbox, .toast {
+  border-color: #292929 !important;
+}
+.pagehead h1, .brand, .rowtitle, .metric strong,
+.modalhead h2, .bootTitle, .bootAgency {
+  color: #ededed !important;
+}
+.nav button.active {
+  color: #eeeeee !important;
+  border-left-color: #d8d8d8 !important;
+  background: linear-gradient(90deg, rgba(255,255,255,.075), transparent 78%) !important;
+}
+.nav button:hover, .btn:hover {
+  color: #f2f2f2 !important;
+  border-color: #777 !important;
+}
+.metric.alert strong, .status.active, .status.alert,
+.notice, .notice strong, .norm-table .rank-name,
+.norm-table .rank-limit, .norm-section-title span,
+.ab-value, .ab-card strong, .shop-card h3 {
+  color: #c9c9c9 !important;
+}
+.norm-table-wrap, .norm-table th, .norm-table td,
+.norm-card, .ab-intro, .ab-card, .shop-card {
+  border-color: rgba(210,210,210,.17) !important;
+}
+.norm-table th, .panelhead, .bootHeader {
+  background: rgba(255,255,255,.025) !important;
+}
+.bar i, .bootProgress i {
+  background: #bdbdbd !important;
+}
+</style>
+
 </head>
 <body>
 <div id="noise"></div><div id="scan"></div><div id="vignette"></div><div id="glitch"></div>
